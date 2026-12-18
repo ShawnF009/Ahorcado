@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">El Ahorcado</string>
+
+    <!-- Navegación -->
+    <string name="nav_play">Jugar</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Inicio -->
+    <string name="home_title">Configurar partida</string>
+    <string name="player_name_label">Nombre del jugador</string>
+    <string name="player_name_error">Escribe un nombre para empezar</string>
+    <string name="category_title">Categoría</string>
+    <string name="category_animals">Animales</string>
+    <string name="category_computers">Informática</string>
+    <string name="category_sports">Deportes</string>
+    <string name="difficulty_title">Dificultad</string>
+    <string name="difficulty_easy">Fácil (8 intentos)</string>
+    <string name="difficulty_normal">Normal (6 intentos)</string>
+    <string name="difficulty_hard">Difícil (4 intentos)</string>
+    <string name="start_game">Empezar partida</string>
+
+    <!-- Juego -->
+    <string name="game_title">Partida</string>
+    <string name="abandon_game">Abandonar</string>
+    <string name="abandon_dialog_title">¿Abandonar partida?</string>
+    <string name="abandon_dialog_message">Se perderá el progreso de la partida actual.</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="word_progress">Palabra %1$d/\%2$d</string>
+    <string name="category_label">Categoría: %1$s</string>
+    <string name="score_label">Puntuación: %1$d</string>
+    <string name="attempts_label">Intentos restantes: %1$d/\%2$d</string>
+    <string name="letter_input_label">Letra</string>
+    <string name="repeated_letter_error">Esa letra ya se ha probado</string>
+    <string name="submit_letter">Probar</string>
+    <string name="hint_button">Pista (-1 intento)</string>
+    <string name="used_letters_label">Letras usadas: %1$s</string>
+    <string name="used_letters_empty">Ninguna todavía</string>
+    <string name="round_won">¡Palabra adivinada!</string>
+    <string name="round_lost">Sin intentos. La palabra era %1$s</string>
+    <string name="next_word">Siguiente palabra</string>
+    <string name="finish_game">Ver resultado</string>
+    <string name="hangman_cd">Dibujo del ahorcado con %1$d fallos</string>
+
+    <!-- Resultado -->
+    <string name="result_title">Resultado final</string>
+    <string name="result_player">Jugador: %1$s</string>
+    <string name="result_score">Puntuación final: %1$d</string>
+    <string name="summary_title">Palabras jugadas</string>
+    <string name="word_guessed">Acertada</string>
+    <string name="word_missed">Fallada</string>
+    <string name="share_score">Compartir resultado</string>
+    <string name="share_chooser_title">Compartir puntuación</string>
+    <string name="share_text">%1$s ha conseguido \%2$d puntos en El Ahorcado.</string>
+    <string name="play_again">Jugar otra vez</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="dark_theme_setting">Tema oscuro</string>
+    <string name="words_per_game_setting">Palabras por partida</string>
+    <string name="words_count_option">%1$d palabras</string>
+    <string name="hints_setting">Permitir pistas</string>
+    <string name="show_category_setting">Mostrar categoría durante la partida</string>
+</resources>

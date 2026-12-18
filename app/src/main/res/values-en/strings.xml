@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Hangman</string>
+
+    <!-- Navigation -->
+    <string name="nav_play">Play</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_title">Game setup</string>
+    <string name="player_name_label">Player name</string>
+    <string name="player_name_error">Enter a name to start</string>
+    <string name="category_title">Category</string>
+    <string name="category_animals">Animals</string>
+    <string name="category_computers">Computer Science</string>
+    <string name="category_sports">Sports</string>
+    <string name="difficulty_title">Difficulty</string>
+    <string name="difficulty_easy">Easy (8 attempts)</string>
+    <string name="difficulty_normal">Normal (6 attempts)</string>
+    <string name="difficulty_hard">Hard (4 attempts)</string>
+    <string name="start_game">Start game</string>
+
+    <!-- Game -->
+    <string name="game_title">Game</string>
+    <string name="abandon_game">Quit</string>
+    <string name="abandon_dialog_title">Quit game?</string>
+    <string name="abandon_dialog_message">Current game progress will be lost.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="word_progress">Word %1$d/%2$d</string>
+    <string name="category_label">Category: %1$s</string>
+    <string name="score_label">Score: %1$d</string>
+    <string name="attempts_label">Attempts left: %1$d/%2$d</string>
+    <string name="letter_input_label">Letter</string>
+    <string name="repeated_letter_error">You already tried that letter</string>
+    <string name="submit_letter">Guess</string>
+    <string name="hint_button">Hint (-1 attempt)</string>
+    <string name="used_letters_label">Used letters: %1$s</string>
+    <string name="used_letters_empty">None yet</string>
+    <string name="round_won">Word guessed!</string>
+    <string name="round_lost">Out of attempts. The word was %1$s</string>
+    <string name="next_word">Next word</string>
+    <string name="finish_game">See results</string>
+    <string name="hangman_cd">Hangman drawing with %1$d mistakes</string>
+
+    <!-- Result -->
+    <string name="result_title">Final result</string>
+    <string name="result_player">Player: %1$s</string>
+    <string name="result_score">Final score: %1$d</string>
+    <string name="summary_title">Played words</string>
+    <string name="word_guessed">Guessed</string>
+    <string name="word_missed">Missed</string>
+    <string name="share_score">Share result</string>
+    <string name="share_chooser_title">Share score</string>
+    <string name="share_text">%1$s scored %2$d points in Hangman.</string>
+    <string name="play_again">Play again</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="dark_theme_setting">Dark theme</string>
+    <string name="words_per_game_setting">Words per game</string>
+    <string name="words_count_option">%1$d words</string>
+    <string name="hints_setting">Enable hints</string>
+    <string name="show_category_setting">Show category during game</string>
+</resources>
